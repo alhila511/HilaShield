@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.log
+hila_shield_config.json
+BawabatAlHila_Quarantine/
+.venv/
